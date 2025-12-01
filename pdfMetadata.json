@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "birds.pdf",
+    "path": "pdfs/birds.pdf",
+    "title": "Protect Our Species: Birds",
+    "description": "Overview of global bird diversity, why birds matter for ecosystems and economies, major threats such as habitat loss, climate change, invasive species, plastics and pesticides, and specific actions people can take to help protect bird species."
+  },
+  {
+    "filename": "birds2.pdf",
+    "path": "pdfs/birds2.pdf",
+    "title": "Wildlife of Antarctica",
+    "description": "Introduction to Antarctic wildlife and food webs, with a focus on penguins, krill, seals, and orcas, explaining how energy flows through the Antarctic ecosystem and how different species are adapted to life in extreme cold."
+  },
+  {
+    "filename": "birds3.pdf",
+    "path": "pdfs/birds3.pdf",
+    "title": "Rainforest Birds: Habitat in Young Conifer Forests",
+    "description": "U.S. Geological Survey guide on rainforest birds in the Pacific Northwest, describing young conifer forests, breeding bird species, habitat needs, population trends, and forest management practices that support bird conservation."
+  },
+  {
+    "filename": "birds4.pdf",
+    "path": "pdfs/birds4.pdf",
+    "title": "Forestry for Maine Birds",
+    "description": "Maine Audubon guidebook for managing woodlots with birds in mind, covering priority forest bird species, their habitat needs, threats, forest habitat structures in Maine, and practical forestry strategies that benefit birds and other wildlife."
+  }
+]

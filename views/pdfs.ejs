@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>PDF List</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Available PDFs</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/pdfs">View PDFs</a>
+    </nav>
+  </header>
+
+  <main>
+    <% if (pdfs.length === 0) { %>
+      <p>No PDFs found.</p>
+    <% } else { %>
+      <ul class="pdf-list">
+        <% pdfs.forEach(pdf => { %>
+          <li class="pdf-item">
+            <h2><%= pdf.title %></h2>
+            <p><%= pdf.description %></p>
+            <a href="/pdfs/<%= pdf.filename %>">View / Download</a>
+          </li>
+        <% }) %>
+      </ul>
+    <% } %>
+  </main>
+
+  <footer>
+    <p>&copy; <%= new Date().getFullYear() %> PDF Library</p>
+  </footer>
+</body>
+</html>
